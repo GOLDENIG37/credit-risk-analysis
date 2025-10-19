@@ -56,3 +56,11 @@ def save_processed(df: pd.DataFrame, path: str) -> None:
     """Persist the processed dataframe to disk."""
     df.to_csv(path, index=False)
     print(f"Saved processed data → {path}")
+
+
+def outlier_report(df, cols=None, threshold=3.0):
+    """Flag rows where any numeric column exceeds `threshold` standard deviations."""
+    if cols is None:
+        cols = df.select_dtypes(include='number').columns
+    z = ((df[cols] - df[cols].mean()) / df[cols].std()).abs()
+    return (z > threshold).any(axis=1).sum()
