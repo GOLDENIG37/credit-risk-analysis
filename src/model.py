@@ -84,3 +84,13 @@ def plot_roc(pipeline: Pipeline, X_test: pd.DataFrame, y_test: pd.Series,
     ax.set_ylabel('True Positive Rate')
     ax.set_title('ROC Curve')
     ax.legend()
+
+
+def summary_table(results: dict) -> None:
+    """Print a clean comparison table of all model results."""
+    import pandas as pd
+    rows = []
+    for name, r in results.items():
+        rows.append({'Model': name, 'Accuracy': round(r['accuracy'], 4),
+                     'ROC-AUC': round(r['roc_auc'], 4)})
+    print(pd.DataFrame(rows).to_string(index=False))
