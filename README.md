@@ -115,3 +115,13 @@ This is the first phase — EDA and a baseline model. The roadmap from here:
 ## Stack
 
 Python 3.10 · pandas · scikit-learn · matplotlib · seaborn · Jupyter
+
+---
+
+## About this project
+
+This was my first serious data science project after transitioning from frontend development. I'd been doing analytics work informally for a while — tracking user funnels, pulling data to answer product questions — but this was the first time I structured it properly: modular code, reusable functions, a README someone else could follow.
+
+The credit risk domain felt like a natural starting point. I'd seen enough A/B test results and user behaviour dashboards to be comfortable with the idea that data should drive decisions. Banking and lending just takes that principle to its logical extreme — every loan approval is a model output with real consequences.
+
+This repo connects forward to [employee-attrition](https://github.com/GOLDENIG37/employee-attrition) and [customer-clv-segmentation](https://github.com/GOLDENIG37/customer-clv-segmentation), which go further technically. The progression is intentional.
